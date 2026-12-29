@@ -257,16 +257,15 @@ Through this project, I gained practical experience in:
 ## 📁 Repository Structure
 
 ```text
-ESP32-Live-Voice-Transfer-I2S/
+ESP32-Live-Voice-Transfer/
 │
 ├── README.md
-│
+├── LICENSE
 ├── src/
 │   └── ESP32_Voice_Transfer.ino
-│
-├── project_setup.webp
-│
-└── circuit_diagram.png
+├── hardware_setup.jpeg
+├── circuit_diagram.png
+└── ESP32_Live_Voice_Transfer_Demo.mp4
 ```
 
 ## 👩‍💻 Author
